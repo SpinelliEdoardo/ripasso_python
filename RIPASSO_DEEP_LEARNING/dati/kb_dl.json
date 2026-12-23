@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc_01",
+    "titolo": "Gradient Descent e Backpropagation",
+    "testo": "Il Gradient Descent aggiorna i pesi di una rete neurale nella direzione opposta al gradiente della funzione di loss. La backpropagation applica la chain rule in modo efficiente dal layer di uscita verso i layer iniziali. Un learning rate troppo alto causa divergenza, mentre un learning rate troppo basso rallenta la convergenza."
+  },
+  {
+    "id": "doc_02",
+    "titolo": "Regolarizzazione e Overfitting",
+    "testo": "L'overfitting si manifesta quando la loss di training continua a scendere mentre la loss di validation risale. Per ridurlo si usano tecniche come Dropout, regolarizzazione L1 e L2, EarlyStopping, data augmentation e raccolta di nuovi dati rappresentativi."
+  },
+  {
+    "id": "doc_03",
+    "titolo": "Reti Convoluzionali e Residual Networks",
+    "testo": "Le CNN sfruttano convoluzioni locali e condivisione dei pesi per ottenere equivariancia alla traslazione sulle immagini. Le reti ResNet introducono skip connection additive che facilitano il flusso del gradiente nelle architetture molto profonde."
+  },
+  {
+    "id": "doc_04",
+    "titolo": "Self-Attention e Architettura Transformer",
+    "testo": "Il meccanismo di scaled dot-product attention calcola i pesi di attenzione come softmax di Q per K trasposto diviso per la radice quadrata di d_k. Il Transformer sostituisce la ricorrenza delle RNN con attenzione multi-testa, positional encoding, layer normalization e connessioni residuali."
+  },
+  {
+    "id": "doc_05",
+    "titolo": "Retrieval-Augmented Generation (RAG)",
+    "testo": "RAG combina un modello generativo con una fase di recupero da una base di conoscenza esterna. I documenti vengono suddivisi in chunk, trasformati in vettori e indicizzati. A tempo di query si recuperano i chunk più simili tramite cosine similarity e li si inserisce nel prompt come contesto."
+  },
+  {
+    "id": "doc_06",
+    "titolo": "LoRA e Quantizzazione per LLM",
+    "testo": "LoRA congela i pesi originali di un modello pre-addestrato e aggiunge due matrici a basso rango A e B per adattare il layer con pochissimi parametri trainabili. La quantizzazione riduce la precisione numerica dei pesi, ad esempio da float32 a int8 o int4, diminuendo memoria e latenza."
+  }
+]
